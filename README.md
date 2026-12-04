@@ -42,7 +42,7 @@ self-contained in that one file.
 ## Repo layout
 
 - `game/index.html` — the whole game (single self-contained file, incl. a
-  curated ~2,000-word dictionary).
+  curated 16,753-word dictionary).
 - `main.ts` — the make.fun program entrypoint (Node 22, erasable TypeScript,
   stdlib only): copies `game/index.html` to `$MAKEFUN_OUTPUT_DIR/index.html`,
   mirrors `game/` and `screenshots/`, and writes `/output/dossier.json`
